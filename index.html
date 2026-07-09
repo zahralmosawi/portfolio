@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Zahra Almosawi | Portfolio</title>
+<meta name="description" content="Portfolio of Zahra Almosawi, a full-stack software developer building healthcare platforms, iOS apps, ML systems, and games."/>
+<meta name="theme-color" content="#020202"/>
+<link rel="icon" href="favicon.svg"/>
+
+<!-- Open Graph / social preview (update the URL + image when you deploy) -->
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="Zahra Almosawi — Software Developer"/>
+<meta property="og:description" content="Full-stack developer building healthcare platforms, iOS apps, ML systems, and games."/>
+
+<link href="https://fonts.googleapis.com/css2?family=Jersey+25&family=Ubuntu+Sans:wght@400;500;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="styles.css"/>
+
+</head>
+
+<body class="antialiased selection:bg-primary-container selection:text-primary">
+
+<!-- ===== Navigation ===== -->
+<nav class="fixed top-0 w-full z-50 glass-nav border-b border-white/5">
+    <div class="flex justify-between items-center max-w-container mx-auto px-6 h-20">
+        <a href="#top" class="group flex items-baseline gap-1" aria-label="Zahra Almosawi — home">
+            <span class="font-mono text-primary text-lg leading-none transition-transform duration-300 group-hover:-translate-x-0.5">&lt;</span>
+            <span class="font-jersey text-2xl leading-none"><span class="text-on-surface">Zahra</span><span class="text-primary">Almosawi</span></span>
+            <span class="font-mono text-primary text-lg leading-none transition-transform duration-300 group-hover:translate-x-0.5">/&gt;</span>
+        </a>
+
+        <!-- Desktop nav -->
+        <div class="hidden md:flex items-center gap-8 text-sm">
+            <a class="text-on-surface-variant hover:text-primary transition-colors" href="#top">About</a>
+            <a class="text-on-surface-variant hover:text-primary transition-colors" href="#skills">Skills</a>
+            <a class="text-on-surface-variant hover:text-primary transition-colors" href="#work">Work</a>
+            <a class="text-on-surface-variant hover:text-primary transition-colors" href="#contact">Contact</a>
+        </div>
+
+        <!-- Mobile toggle -->
+        <button id="menu-toggle" class="md:hidden text-on-surface p-2" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
+            <svg id="icon-menu" class="w-6 h-6" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+            <svg id="icon-close" class="w-6 h-6 hidden" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-white/5 px-6 py-4 flex flex-col gap-4 text-sm bg-background/95">
+        <a class="text-on-surface-variant hover:text-primary transition-colors py-1" href="#top">About</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors py-1" href="#skills">Skills</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors py-1" href="#work">Work</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors py-1" href="#contact">Contact</a>
+    </div>
+</nav>
+
+<main id="top" class="max-w-container mx-auto px-6 pt-32 pb-0">
+
+    <!-- ===== Hero ===== -->
+    <section class="relative min-h-[88vh] flex flex-col justify-center py-14 md:py-20 overflow-hidden -mx-6 px-6">
+        <span class="hero-glow g1"></span>
+        <span class="hero-glow g2"></span>
+
+        <p class="font-mono text-xs sm:text-sm text-primary tracking-widest uppercase mb-6 h-5 relative z-10">
+            <span id="typewriter">Software Engineer</span><span class="type-cursor"></span>
+        </p>
+
+        <!-- HERO NAME — Version A (Ubuntu 800). To switch to Version B (mono), see notes. -->
+        <h1 class="font-sans font-extrabold uppercase text-on-surface leading-[0.95] tracking-[-0.02em] relative z-10">
+            <span class="block text-[clamp(44px,11vw,136px)]">Zahra</span>
+            <span class="block text-[clamp(44px,11vw,136px)] md:text-right">Almosawi<span class="text-primary">.</span></span>
+        </h1>
+
+        <div class="grid md:grid-cols-12 gap-6 md:gap-8 mt-10 md:mt-14 items-start relative z-10">
+            <p class="md:col-span-2 font-mono text-xs text-muted tracking-widest pt-1">(ABOUT)</p>
+            <p class="md:col-span-6 text-base leading-relaxed text-on-surface-variant">
+                I'm a Software Engineer who enjoys transforming ideas into meaningful digital experiences. From web and mobile applications to AI-powered solutions and games, I focus on building products that are practical, polished, and impactful. Driven by curiosity and a commitment to quality, I love solving problems, learning new technologies, and creating solutions that make a difference.
+            </p>
+            <div class="md:col-span-4 flex flex-wrap md:justify-end gap-4 content-start">
+                <a class="bg-white text-black px-7 py-3.5 font-bold hover:bg-gray-200 transition-colors inline-flex items-center gap-2" href="#work">
+                    View Work <span aria-hidden="true">&rarr;</span>
+                </a>
+                <a class="border border-outline-variant text-on-surface px-7 py-3.5 font-bold hover:border-primary hover:text-primary transition-colors" href="#contact">
+                    Get in Touch
+                </a>
+            </div>
+        </div>
+
+        <div class="flex justify-center mt-14 md:mt-20 relative z-10">
+            <a href="#approach" class="scroll-cue" aria-label="Scroll to next section">
+                SCROLL
+                <span class="scroll-line"></span>
+            </a>
+        </div>
+    </section>
+
+    <!-- ===== How I Work ===== -->
+    <section class="py-16 md:py-24" id="approach">
+        <div class="grid md:grid-cols-2 gap-12 md:gap-16 items-start">
+            <!-- Sticky intro -->
+            <div class="md:sticky md:top-28 reveal">
+                <p class="font-mono text-xs text-muted tracking-widest uppercase mb-4">(My Mission)</p>
+                <h2 class="font-sans font-extrabold uppercase text-4xl md:text-5xl tracking-tight leading-[0.95] text-on-surface mb-8">
+                    How I<br/>Work<span class="text-primary">.</span>
+                </h2>
+                <p class="text-lg leading-relaxed text-on-surface-variant max-w-md">
+                    I believe technology is most powerful when it solves real problems. Whether I'm building a web platform, a mobile application, an AI solution, or a game, I enjoy turning ideas into polished products that people can genuinely benefit from. Curiosity drives me, quality guides me, and learning keeps me moving forward.
+                </p>
+            </div>
+
+            <!-- Steps with scroll progress line -->
+            <div class="relative pl-8 md:pl-10" id="mission-steps">
+                <span class="absolute left-0 top-0 bottom-0 w-px bg-white/10" aria-hidden="true"></span>
+                <span id="mission-progress" class="absolute left-0 top-0 w-px bg-primary" style="height:0" aria-hidden="true"></span>
+                <div class="step-row reveal" style="--delay:0ms">
+                    <div class="flex items-baseline gap-5 md:gap-7">
+                        <span class="step-num-lg text-4xl md:text-5xl shrink-0">01</span>
+                        <div>
+                            <h3 class="text-xl font-bold text-on-surface">Discover</h3>
+                            <p class="font-mono text-xs text-primary tracking-wider uppercase mt-1">Understand the problem first</p>
+                            <p class="text-sm text-muted leading-relaxed mt-3 max-w-md">Before writing code, I focus on understanding the goal, the users, and the challenges. The best solutions come from solving the right problem, not just building features.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="step-row reveal" style="--delay:120ms">
+                    <div class="flex items-baseline gap-5 md:gap-7">
+                        <span class="step-num-lg text-4xl md:text-5xl shrink-0">02</span>
+                        <div>
+                            <h3 class="text-xl font-bold text-on-surface">Design</h3>
+                            <p class="font-mono text-xs text-primary tracking-wider uppercase mt-1">Plan with purpose</p>
+                            <p class="text-sm text-muted leading-relaxed mt-3 max-w-md">I turn ideas into clear designs and structured plans, thinking through user experience, functionality, and scalability before development begins.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="step-row reveal" style="--delay:240ms">
+                    <div class="flex items-baseline gap-5 md:gap-7">
+                        <span class="step-num-lg text-4xl md:text-5xl shrink-0">03</span>
+                        <div>
+                            <h3 class="text-xl font-bold text-on-surface">Build</h3>
+                            <p class="font-mono text-xs text-primary tracking-wider uppercase mt-1">Bring ideas to life</p>
+                            <p class="text-sm text-muted leading-relaxed mt-3 max-w-md">I develop applications with clean code, attention to detail, and a strong focus on quality, creating solutions that are both functional and maintainable.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="step-row reveal" style="--delay:360ms">
+                    <div class="flex items-baseline gap-5 md:gap-7">
+                        <span class="step-num-lg text-4xl md:text-5xl shrink-0">04</span>
+                        <div>
+                            <h3 class="text-xl font-bold text-on-surface">Improve</h3>
+                            <p class="font-mono text-xs text-primary tracking-wider uppercase mt-1">Refine and grow</p>
+                            <p class="text-sm text-muted leading-relaxed mt-3 max-w-md">Great software is never finished. I continuously test, learn, and improve each project to create better experiences and stronger solutions over time.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section class="py-16 md:py-24" id="skills">
+        <h2 class="font-sans font-extrabold uppercase text-3xl md:text-4xl tracking-tight text-on-surface mb-2 reveal">Tech I Work With</h2>
+        <p class="text-on-surface-variant mb-8 max-w-xl">Building across web, mobile, AI, desktop, and game development.</p>
+
+        <div class="marquee" aria-label="Technology skills">
+            <div class="strip-fade left"></div>
+            <div class="strip-fade right"></div>
+            <div class="marquee-track">
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/csharp/csharp-original.svg" alt="C# logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">C#</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/java/java-original.svg" alt="Java logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">Java</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" alt="Python logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">Python</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/javascript/javascript-original.svg" alt="JavaScript logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">JavaScript</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg" alt="TypeScript logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">TypeScript</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/swift/swift-original.svg" alt="Swift logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">Swift</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/php/php-original.svg" alt="PHP logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">PHP</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/html5/html5-original.svg" alt="HTML5 logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">HTML5</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/css3/css3-original.svg" alt="CSS3 logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">CSS3</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/dotnetcore/dotnetcore-original.svg" alt="ASP.NET Core logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">ASP.NET Core</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" alt="React logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">React</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nodejs/nodejs-original.svg" alt="Node.js logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">Node.js</span>
+                </div>
+                <div class="logo-tile">
+                    <img class="invert-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/express/express-original.svg" alt="Express.js logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">Express.js</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nestjs/nestjs-original.svg" alt="NestJS logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">NestJS</span>
+                </div>
+                <div class="logo-tile">
+                    <img class="invert-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/django/django-plain.svg" alt="Django logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">Django</span>
+                </div>
+                <div class="logo-tile">
+                    <img class="invert-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/unity/unity-original.svg" alt="Unity logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">Unity</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/scikitlearn/scikitlearn-original.svg" alt="Scikit-learn logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">Scikit-learn</span>
+                </div>
+                <div class="logo-tile">
+                    <img class="invert-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/pandas/pandas-original.svg" alt="Pandas logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">Pandas</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/numpy/numpy-original.svg" alt="NumPy logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">NumPy</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">Matplotlib</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="SQL Server logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">SQL Server</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postgresql/postgresql-original.svg" alt="PostgreSQL logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">PostgreSQL</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/mongodb/mongodb-original.svg" alt="MongoDB logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">MongoDB</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/supabase/supabase-original.svg" alt="Supabase logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">Supabase</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/azure/azure-original.svg" alt="Azure logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">Azure</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/docker/docker-original.svg" alt="Docker logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">Docker</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" alt="Git logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">Git</span>
+                </div>
+                <div class="logo-tile">
+                    <img class="invert-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/github/github-original.svg" alt="GitHub logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">GitHub</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/githubactions/githubactions-original.svg" alt="GitHub Actions logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">GitHub Actions</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postman/postman-original.svg" alt="Postman logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">Postman</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/figma/figma-original.svg" alt="Figma logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">Figma</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/csharp/csharp-original.svg" alt="C# logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">C#</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/java/java-original.svg" alt="Java logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">Java</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" alt="Python logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">Python</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/javascript/javascript-original.svg" alt="JavaScript logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">JavaScript</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/typescript/typescript-original.svg" alt="TypeScript logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">TypeScript</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/swift/swift-original.svg" alt="Swift logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">Swift</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/php/php-original.svg" alt="PHP logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">PHP</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/html5/html5-original.svg" alt="HTML5 logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">HTML5</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/css3/css3-original.svg" alt="CSS3 logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">CSS3</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/dotnetcore/dotnetcore-original.svg" alt="ASP.NET Core logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">ASP.NET Core</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" alt="React logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">React</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nodejs/nodejs-original.svg" alt="Node.js logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">Node.js</span>
+                </div>
+                <div class="logo-tile">
+                    <img class="invert-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/express/express-original.svg" alt="Express.js logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">Express.js</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/nestjs/nestjs-original.svg" alt="NestJS logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">NestJS</span>
+                </div>
+                <div class="logo-tile">
+                    <img class="invert-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/django/django-plain.svg" alt="Django logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">Django</span>
+                </div>
+                <div class="logo-tile">
+                    <img class="invert-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/unity/unity-original.svg" alt="Unity logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">Unity</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/scikitlearn/scikitlearn-original.svg" alt="Scikit-learn logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">Scikit-learn</span>
+                </div>
+                <div class="logo-tile">
+                    <img class="invert-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/pandas/pandas-original.svg" alt="Pandas logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">Pandas</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/numpy/numpy-original.svg" alt="NumPy logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">NumPy</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">Matplotlib</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="SQL Server logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">SQL Server</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postgresql/postgresql-original.svg" alt="PostgreSQL logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">PostgreSQL</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/mongodb/mongodb-original.svg" alt="MongoDB logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">MongoDB</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/supabase/supabase-original.svg" alt="Supabase logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">Supabase</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/azure/azure-original.svg" alt="Azure logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">Azure</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/docker/docker-original.svg" alt="Docker logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">Docker</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" alt="Git logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">Git</span>
+                </div>
+                <div class="logo-tile">
+                    <img class="invert-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/github/github-original.svg" alt="GitHub logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">GitHub</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/githubactions/githubactions-original.svg" alt="GitHub Actions logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">GitHub Actions</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/postman/postman-original.svg" alt="Postman logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">Postman</span>
+                </div>
+                <div class="logo-tile">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/figma/figma-original.svg" alt="Figma logo" loading="lazy" onerror="this.style.visibility='hidden'"/>
+                    <span class="font-mono text-xs text-muted text-center leading-tight whitespace-nowrap">Figma</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section class="py-16 md:py-24" id="work">
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 items-start">
+            <div class="title-card reveal">
+                <p class="font-mono text-xs text-muted tracking-widest">(01 &mdash; 11)</p>
+                <h2 class="tc-heading">Featured<br/>Work</h2>
+                <div class="flex items-end justify-between">
+                    <p class="font-mono text-xs text-muted tracking-widest uppercase"><span class="hover-hint">Hover a card</span><span class="tap-hint">Tap to expand</span></p>
+                    <span class="tc-circle" aria-hidden="true">&#8599;</span>
+                </div>
+            </div>
+            <article class="p-card reveal" style="--delay:0ms" tabindex="0" aria-label="CareSync — Clinic Appointment & Resource System">
+                <span class="p-index">01</span>
+                <span class="inline-flex items-center justify-center w-12 h-12 bg-primary/5 border border-white/5 mb-5 shrink-0">
+                    <img class="w-7 h-7 object-contain" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/dotnetcore/dotnetcore-original.svg" alt="" loading="lazy" onerror="this.parentElement.style.display='none'"/>
+                </span>
+                <h3 class="font-semibold text-xl text-on-surface mb-1">CareSync</h3>
+                <p class="font-mono text-[11px] text-muted uppercase tracking-wider mb-3 whitespace-nowrap overflow-hidden text-ellipsis">Clinic Appointment & Resource System</p>
+                <p class="text-sm text-on-surface-variant leading-relaxed">Real-time clinic appointment platform on Azure.</p>
+                <div class="p-more">
+                    <div>
+                        <p class="text-sm text-on-surface-variant/90 leading-relaxed pt-3 border-t border-white/5 mt-4">Clinic platform with JWT authentication, role-based access control, and live appointment tracking over SignalR. Built on Web API and Entity Framework Core with Azure SQL, and delivered to Azure App Service through GitHub Actions CI/CD.</p>
+                    </div>
+                </div>
+                <div class="flex gap-2 flex-wrap mt-auto pt-5">
+                        <span class="chip px-2.5 py-1 rounded-none text-[11px] text-on-surface-variant border border-white/5">C#</span>
+                        <span class="chip px-2.5 py-1 rounded-none text-[11px] text-on-surface-variant border border-white/5">ASP.NET Core</span>
+                        <span class="chip px-2.5 py-1 rounded-none text-[11px] text-on-surface-variant border border-white/5">SignalR</span>
+                        <span class="chip px-2.5 py-1 rounded-none text-[11px] text-on-surface-variant border border-white/5">Azure</span>
+                </div>
+                <a class="inline-flex items-center gap-2 text-primary font-bold text-sm mt-5 hover:gap-3 transition-all" href="https://github.com/zahralmosawi/care-sync" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+                    View Project <span aria-hidden="true">&rarr;</span>
+                </a>
+            </article>
+            <article class="p-card reveal" style="--delay:90ms" tabindex="0" aria-label="AI Activity Classification — Wearable Patient Monitoring">
+                <span class="p-index">02</span>
+                <span class="inline-flex items-center justify-center w-12 h-12 bg-primary/5 border border-white/5 mb-5 shrink-0">
+                    <img class="w-7 h-7 object-contain" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" alt="" loading="lazy" onerror="this.parentElement.style.display='none'"/>
+                </span>
+                <h3 class="font-semibold text-xl text-on-surface mb-1">AI Activity Classification</h3>
+                <p class="font-mono text-[11px] text-muted uppercase tracking-wider mb-3 whitespace-nowrap overflow-hidden text-ellipsis">Wearable Patient Monitoring</p>
+                <p class="text-sm text-on-surface-variant leading-relaxed">ML models classifying 13 patient activities from IMU data.</p>
+                <div class="p-more">
+                    <div>
+                        <p class="text-sm text-on-surface-variant/90 leading-relaxed pt-3 border-t border-white/5 mt-4">Benchmarked six machine learning models on wearable IMU sensor data to recognize 13 patient activities, reaching 94.45% accuracy with Random Forest. Powers automated recovery monitoring, with the full evaluation pipeline visualized in Matplotlib.</p>
+                    </div>
+                </div>
+                <div class="flex gap-2 flex-wrap mt-auto pt-5">
+                        <span class="chip px-2.5 py-1 rounded-none text-[11px] text-on-surface-variant border border-white/5">Python</span>
+                        <span class="chip px-2.5 py-1 rounded-none text-[11px] text-on-surface-variant border border-white/5">Scikit-learn</span>
+                        <span class="chip px-2.5 py-1 rounded-none text-[11px] text-on-surface-variant border border-white/5">Pandas</span>
+                        <span class="chip px-2.5 py-1 rounded-none text-[11px] text-on-surface-variant border border-white/5">NumPy</span>
+                </div>
+                <a class="inline-flex items-center gap-2 text-primary font-bold text-sm mt-5 hover:gap-3 transition-all" href="https://github.com/zahralmosawi/AI-Models" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+                    View Project <span aria-hidden="true">&rarr;</span>
+                </a>
+            </article>
+            <article class="p-card reveal" style="--delay:180ms" tabindex="0" aria-label="SCAIS — Smart Course Advising System">
+                <span class="p-index">03</span>
+                <span class="inline-flex items-center justify-center w-12 h-12 bg-primary/5 border border-white/5 mb-5 shrink-0">
+                    <img class="w-7 h-7 object-contain" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/csharp/csharp-original.svg" alt="" loading="lazy" onerror="this.parentElement.style.display='none'"/>
+                </span>
+                <h3 class="font-semibold text-xl text-on-surface mb-1">SCAIS</h3>
+                <p class="font-mono text-[11px] text-muted uppercase tracking-wider mb-3 whitespace-nowrap overflow-hidden text-ellipsis">Smart Course Advising System</p>
+                <p class="text-sm text-on-surface-variant leading-relaxed">Desktop system automating academic advising at BIT.</p>
+                <div class="p-more">
+                    <div>
+                        <p class="text-sm text-on-surface-variant/90 leading-relaxed pt-3 border-t border-white/5 mt-4">Windows desktop system for Bahrain Institute of Technology that automates academic advising — recommending eligible courses, validating prerequisites and corequisites against academic history, and tracking specialization progress across four IT tracks in a layered C# architecture.</p>
+                    </div>
+                </div>
+                <div class="flex gap-2 flex-wrap mt-auto pt-5">
+                        <span class="chip px-2.5 py-1 rounded-none text-[11px] text-on-surface-variant border border-white/5">C#</span>
+                        <span class="chip px-2.5 py-1 rounded-none text-[11px] text-on-surface-variant border border-white/5">Windows Forms</span>
+                        <span class="chip px-2.5 py-1 rounded-none text-[11px] text-on-surface-variant border border-white/5">MySQL</span>
+                </div>
+                <a class="inline-flex items-center gap-2 text-primary font-bold text-sm mt-5 hover:gap-3 transition-all" href="https://github.com/zahralmosawi/SCAIS" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+                    View Project <span aria-hidden="true">&rarr;</span>
+                </a>
+            </article>
+            <article class="p-card reveal" style="--delay:0ms" tabindex="0" aria-label="WeLink — iOS Service Marketplace App">
+                <span class="p-index">04</span>
+                <span class="inline-flex items-center justify-center w-12 h-12 bg-primary/5 border border-white/5 mb-5 shrink-0">
+                    <img class="w-7 h-7 object-contain" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/swift/swift-original.svg" alt="" loading="lazy" onerror="this.parentElement.style.display='none'"/>
+                </span>
+                <h3 class="font-semibold text-xl text-on-surface mb-1">WeLink</h3>
+                <p class="font-mono text-[11px] text-muted uppercase tracking-wider mb-3 whitespace-nowrap overflow-hidden text-ellipsis">iOS Service Marketplace App</p>
+                <p class="text-sm text-on-surface-variant leading-relaxed">Native iOS marketplace with booking, payments, and reviews.</p>
+                <div class="p-more">
+                    <div>
+                        <p class="text-sm text-on-surface-variant/90 leading-relaxed pt-3 border-t border-white/5 mt-4">Native iOS app covering the full marketplace journey — booking, payments, and reviews — with real-time data sync through Supabase and a recommendation system driven by user ratings. Structured around UIKit, Storyboard, and MVC.</p>
+                    </div>
+                </div>
+                <div class="flex gap-2 flex-wrap mt-auto pt-5">
+                        <span class="chip px-2.5 py-1 rounded-none text-[11px] text-on-surface-variant border border-white/5">Swift</span>
+                        <span class="chip px-2.5 py-1 rounded-none text-[11px] text-on-surface-variant border border-white/5">UIKit</span>
+                        <span class="chip px-2.5 py-1 rounded-none text-[11px] text-on-surface-variant border border-white/5">Supabase</span>
+                </div>
+                <a class="inline-flex items-center gap-2 text-primary font-bold text-sm mt-5 hover:gap-3 transition-all" href="https://github.com/zahralmosawi/welink" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+                    View Project <span aria-hidden="true">&rarr;</span>
+                </a>
+            </article>
+            <article class="p-card reveal" style="--delay:90ms" tabindex="0" aria-label="Castify — Modern Podcast Listening App">
+                <span class="p-index">05</span>
+                <span class="inline-flex items-center justify-center w-12 h-12 bg-primary/5 border border-white/5 mb-5 shrink-0">
+                    <img class="w-7 h-7 object-contain" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/react/react-original.svg" alt="" loading="lazy" onerror="this.parentElement.style.display='none'"/>
+                </span>
+                <h3 class="font-semibold text-xl text-on-surface mb-1">Castify</h3>
+                <p class="font-mono text-[11px] text-muted uppercase tracking-wider mb-3 whitespace-nowrap overflow-hidden text-ellipsis">Modern Podcast Listening App</p>
+                <p class="text-sm text-on-surface-variant leading-relaxed">Full-stack podcast app with boards and custom profiles.</p>
+                <div class="p-more">
+                    <div>
+                        <p class="text-sm text-on-surface-variant/90 leading-relaxed pt-3 border-t border-white/5 mt-4">Full-stack podcast platform where listeners browse shows, organize favorites into personal boards, and customize their profiles. A React and Vite frontend talks to a Node and Express API over MongoDB, with Cloudinary handling media.</p>
+                    </div>
+                </div>
+                <div class="flex gap-2 flex-wrap mt-auto pt-5">
+                        <span class="chip px-2.5 py-1 rounded-none text-[11px] text-on-surface-variant border border-white/5">React</span>
+                        <span class="chip px-2.5 py-1 rounded-none text-[11px] text-on-surface-variant border border-white/5">Vite</span>
+                        <span class="chip px-2.5 py-1 rounded-none text-[11px] text-on-surface-variant border border-white/5">Node.js</span>
+                        <span class="chip px-2.5 py-1 rounded-none text-[11px] text-on-surface-variant border border-white/5">MongoDB</span>
+                </div>
+                <a class="inline-flex items-center gap-2 text-primary font-bold text-sm mt-5 hover:gap-3 transition-all" href="https://github.com/zahralmosawi/castify-front-end-app" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+                    View Project <span aria-hidden="true">&rarr;</span>
+                </a>
+            </article>
+            <article class="p-card reveal" style="--delay:180ms" tabindex="0" aria-label="NextChapter — Career Development Platform">
+                <span class="p-index">06</span>
+                <span class="inline-flex items-center justify-center w-12 h-12 bg-primary/5 border border-white/5 mb-5 shrink-0">
+                    <img class="w-7 h-7 object-contain invert-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/django/django-plain.svg" alt="" loading="lazy" onerror="this.parentElement.style.display='none'"/>
+                </span>
+                <h3 class="font-semibold text-xl text-on-surface mb-1">NextChapter</h3>
+                <p class="font-mono text-[11px] text-muted uppercase tracking-wider mb-3 whitespace-nowrap overflow-hidden text-ellipsis">Career Development Platform</p>
+                <p class="text-sm text-on-surface-variant leading-relaxed">Secure platform for a 9-month career program.</p>
+                <div class="p-more">
+                    <div>
+                        <p class="text-sm text-on-surface-variant/90 leading-relaxed pt-3 border-t border-white/5 mt-4">Secure web platform supporting a 9-month career development program, pairing role-based advisor dashboards with personalized progress tracking that follows each student from enrollment to completion. Built with Django and PostgreSQL.</p>
+                    </div>
+                </div>
+                <div class="flex gap-2 flex-wrap mt-auto pt-5">
+                        <span class="chip px-2.5 py-1 rounded-none text-[11px] text-on-surface-variant border border-white/5">Python</span>
+                        <span class="chip px-2.5 py-1 rounded-none text-[11px] text-on-surface-variant border border-white/5">Django</span>
+                        <span class="chip px-2.5 py-1 rounded-none text-[11px] text-on-surface-variant border border-white/5">PostgreSQL</span>
+                </div>
+                <a class="inline-flex items-center gap-2 text-primary font-bold text-sm mt-5 hover:gap-3 transition-all" href="https://github.com/zahralmosawi/NextChapter" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+                    View Project <span aria-hidden="true">&rarr;</span>
+                </a>
+            </article>
+            <article class="p-card reveal" style="--delay:0ms" tabindex="0" aria-label="Off the Dial — 3D Puzzle Horror Game">
+                <span class="p-index">07</span>
+                <span class="inline-flex items-center justify-center w-12 h-12 bg-primary/5 border border-white/5 mb-5 shrink-0">
+                    <img class="w-7 h-7 object-contain invert-logo" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/unity/unity-original.svg" alt="" loading="lazy" onerror="this.parentElement.style.display='none'"/>
+                </span>
+                <h3 class="font-semibold text-xl text-on-surface mb-1">Off the Dial</h3>
+                <p class="font-mono text-[11px] text-muted uppercase tracking-wider mb-3 whitespace-nowrap overflow-hidden text-ellipsis">3D Puzzle Horror Game</p>
+                <p class="text-sm text-on-surface-variant leading-relaxed">First-person puzzle-horror with adaptive enemy AI.</p>
+                <div class="p-more">
+                    <div>
+                        <p class="text-sm text-on-surface-variant/90 leading-relaxed pt-3 border-t border-white/5 mt-4">Atmospheric first-person experience built around stealth, sound-based enemy detection, and adaptive AI that hunts the player across interconnected zones. Engineered in Unity 6 on the Universal Render Pipeline for moody, cinematic lighting.</p>
+                    </div>
+                </div>
+                <div class="flex gap-2 flex-wrap mt-auto pt-5">
+                        <span class="chip px-2.5 py-1 rounded-none text-[11px] text-on-surface-variant border border-white/5">Unity 6</span>
+                        <span class="chip px-2.5 py-1 rounded-none text-[11px] text-on-surface-variant border border-white/5">C#</span>
+                        <span class="chip px-2.5 py-1 rounded-none text-[11px] text-on-surface-variant border border-white/5">URP</span>
+                </div>
+                <a class="inline-flex items-center gap-2 text-primary font-bold text-sm mt-5 hover:gap-3 transition-all" href="https://github.com/zahralmosawi/off-the-dial" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+                    View Project <span aria-hidden="true">&rarr;</span>
+                </a>
+            </article>
+            <article class="p-card reveal" style="--delay:90ms" tabindex="0" aria-label="Projects Board — Project Documentation App">
+                <span class="p-index">08</span>
+                <span class="inline-flex items-center justify-center w-12 h-12 bg-primary/5 border border-white/5 mb-5 shrink-0">
+                    <img class="w-7 h-7 object-contain" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/mongodb/mongodb-original.svg" alt="" loading="lazy" onerror="this.parentElement.style.display='none'"/>
+                </span>
+                <h3 class="font-semibold text-xl text-on-surface mb-1">Projects Board</h3>
+                <p class="font-mono text-[11px] text-muted uppercase tracking-wider mb-3 whitespace-nowrap overflow-hidden text-ellipsis">Project Documentation App</p>
+                <p class="text-sm text-on-surface-variant leading-relaxed">MEN-stack CRUD app for documenting projects.</p>
+                <div class="p-more">
+                    <div>
+                        <p class="text-sm text-on-surface-variant/90 leading-relaxed pt-3 border-t border-white/5 mt-4">MEN-stack application giving students, professionals, and creatives a private space to document their work. Authenticated users manage a personal gallery of projects, creating, updating, and deleting entries organized by category and description.</p>
+                    </div>
+                </div>
+                <div class="flex gap-2 flex-wrap mt-auto pt-5">
+                        <span class="chip px-2.5 py-1 rounded-none text-[11px] text-on-surface-variant border border-white/5">MongoDB</span>
+                        <span class="chip px-2.5 py-1 rounded-none text-[11px] text-on-surface-variant border border-white/5">Express</span>
+                        <span class="chip px-2.5 py-1 rounded-none text-[11px] text-on-surface-variant border border-white/5">Node.js</span>
+                </div>
+                <a class="inline-flex items-center gap-2 text-primary font-bold text-sm mt-5 hover:gap-3 transition-all" href="https://project-board-j6oz.onrender.com/" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+                    View Project <span aria-hidden="true">&rarr;</span>
+                </a>
+            </article>
+            <article class="p-card reveal" style="--delay:180ms" tabindex="0" aria-label="Movie Review — Film Review & Rating Platform">
+                <span class="p-index">09</span>
+                <span class="inline-flex items-center justify-center w-12 h-12 bg-primary/5 border border-white/5 mb-5 shrink-0">
+                    <img class="w-7 h-7 object-contain" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/php/php-original.svg" alt="" loading="lazy" onerror="this.parentElement.style.display='none'"/>
+                </span>
+                <h3 class="font-semibold text-xl text-on-surface mb-1">Movie Review</h3>
+                <p class="font-mono text-[11px] text-muted uppercase tracking-wider mb-3 whitespace-nowrap overflow-hidden text-ellipsis">Film Review & Rating Platform</p>
+                <p class="text-sm text-on-surface-variant leading-relaxed">PHP platform for publishing and managing reviews.</p>
+                <div class="p-more">
+                    <div>
+                        <p class="text-sm text-on-surface-variant/90 leading-relaxed pt-3 border-t border-white/5 mt-4">Community platform where authenticated users publish film reviews, upload posters and media, and manage their own contributions, with separate admin and creator roles. Built in PHP with session-based authentication, MySQL, and AJAX interactions.</p>
+                    </div>
+                </div>
+                <div class="flex gap-2 flex-wrap mt-auto pt-5">
+                        <span class="chip px-2.5 py-1 rounded-none text-[11px] text-on-surface-variant border border-white/5">PHP</span>
+                        <span class="chip px-2.5 py-1 rounded-none text-[11px] text-on-surface-variant border border-white/5">MySQL</span>
+                        <span class="chip px-2.5 py-1 rounded-none text-[11px] text-on-surface-variant border border-white/5">AJAX</span>
+                </div>
+                <a class="inline-flex items-center gap-2 text-primary font-bold text-sm mt-5 hover:gap-3 transition-all" href="https://github.com/zahralmosawi/movie-review" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+                    View Project <span aria-hidden="true">&rarr;</span>
+                </a>
+            </article>
+            <article class="p-card reveal" style="--delay:0ms" tabindex="0" aria-label="Stroop Game — Cognitive Reaction & Memory Game">
+                <span class="p-index">10</span>
+                <span class="inline-flex items-center justify-center w-12 h-12 bg-primary/5 border border-white/5 mb-5 shrink-0">
+                    <img class="w-7 h-7 object-contain" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/javascript/javascript-original.svg" alt="" loading="lazy" onerror="this.parentElement.style.display='none'"/>
+                </span>
+                <h3 class="font-semibold text-xl text-on-surface mb-1">Stroop Game</h3>
+                <p class="font-mono text-[11px] text-muted uppercase tracking-wider mb-3 whitespace-nowrap overflow-hidden text-ellipsis">Cognitive Reaction & Memory Game</p>
+                <p class="text-sm text-on-surface-variant leading-relaxed">30-round Stroop-effect game testing focus and memory.</p>
+                <div class="p-more">
+                    <div>
+                        <p class="text-sm text-on-surface-variant/90 leading-relaxed pt-3 border-t border-white/5 mt-4">Thirty rounds across three escalating phases — match the font color, then the word itself, then recall a briefly flashed color from memory. Timed responses score ten points per correct answer toward a perfect 300.</p>
+                    </div>
+                </div>
+                <div class="flex gap-2 flex-wrap mt-auto pt-5">
+                        <span class="chip px-2.5 py-1 rounded-none text-[11px] text-on-surface-variant border border-white/5">JavaScript</span>
+                        <span class="chip px-2.5 py-1 rounded-none text-[11px] text-on-surface-variant border border-white/5">HTML</span>
+                        <span class="chip px-2.5 py-1 rounded-none text-[11px] text-on-surface-variant border border-white/5">CSS</span>
+                </div>
+                <a class="inline-flex items-center gap-2 text-primary font-bold text-sm mt-5 hover:gap-3 transition-all" href="https://zahralmosawi.github.io/stroop-game/" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+                    View Project <span aria-hidden="true">&rarr;</span>
+                </a>
+            </article>
+            <article class="p-card reveal" style="--delay:90ms" tabindex="0" aria-label="HR System — Staff & Department Management">
+                <span class="p-index">11</span>
+                <span class="inline-flex items-center justify-center w-12 h-12 bg-primary/5 border border-white/5 mb-5 shrink-0">
+                    <img class="w-7 h-7 object-contain" src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/java/java-original.svg" alt="" loading="lazy" onerror="this.parentElement.style.display='none'"/>
+                </span>
+                <h3 class="font-semibold text-xl text-on-surface mb-1">HR System</h3>
+                <p class="font-mono text-[11px] text-muted uppercase tracking-wider mb-3 whitespace-nowrap overflow-hidden text-ellipsis">Staff & Department Management</p>
+                <p class="text-sm text-on-surface-variant leading-relaxed">Java desktop suite for staff and departments.</p>
+                <div class="p-more">
+                    <div>
+                        <p class="text-sm text-on-surface-variant/90 leading-relaxed pt-3 border-t border-white/5 mt-4">Desktop application designed for a large company's HR department, offering a Swing-based interface to create, search, and maintain staff and department records. Modeled in UML with OOP principles, persisting data through file I/O.</p>
+                    </div>
+                </div>
+                <div class="flex gap-2 flex-wrap mt-auto pt-5">
+                        <span class="chip px-2.5 py-1 rounded-none text-[11px] text-on-surface-variant border border-white/5">Java</span>
+                        <span class="chip px-2.5 py-1 rounded-none text-[11px] text-on-surface-variant border border-white/5">Swing / AWT</span>
+                        <span class="chip px-2.5 py-1 rounded-none text-[11px] text-on-surface-variant border border-white/5">File I/O</span>
+                </div>
+                <a class="inline-flex items-center gap-2 text-primary font-bold text-sm mt-5 hover:gap-3 transition-all" href="https://github.com/zahralmosawi/hr-system" target="_blank" rel="noopener" onclick="event.stopPropagation()">
+                    View Project <span aria-hidden="true">&rarr;</span>
+                </a>
+            </article>
+        </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="py-16 md:py-24 text-center flex flex-col items-center" id="contact">
+        <p class="font-mono text-xs text-muted tracking-widest uppercase mb-4 reveal">(Contact)</p>
+        <h2 class="font-sans font-extrabold uppercase text-4xl md:text-6xl tracking-tight text-on-surface mb-6 reveal" style="--delay:100ms">Let&#39;s Connect<span class="text-primary">.</span></h2>
+        <p class="text-on-surface-variant max-w-xl mb-10 leading-relaxed reveal" style="--delay:200ms">
+            I&#39;m currently open to new opportunities. Whether you have a role in mind, a project you&#39;d like to bring to life, or a problem worth solving, I&#39;d love to hear about it.
+        </p>
+        <a class="cta-fill font-mono text-sm tracking-[0.25em] uppercase px-12 py-5 inline-flex items-center gap-3 mb-12 reveal" style="--delay:300ms" href="mailto:zahralmosawii@gmail.com">
+            Say Hello <span aria-hidden="true">&rarr;</span>
+        </a>
+        <div class="flex gap-6 reveal" style="--delay:400ms">
+            <a class="text-on-surface-variant hover:text-primary transition-colors p-3 rounded-full card-surface inline-flex items-center justify-center" href="https://github.com/zahralmosawi" target="_blank" rel="noopener" aria-label="GitHub">
+                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"/></svg>
+            </a>
+            <a class="text-on-surface-variant hover:text-primary transition-colors p-3 rounded-full card-surface inline-flex items-center justify-center" href="https://www.linkedin.com/in/zahra-almosawi" target="_blank" rel="noopener" aria-label="LinkedIn">
+                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a class="text-on-surface-variant hover:text-primary transition-colors p-3 rounded-full card-surface inline-flex items-center justify-center" href="mailto:zahralmosawii@gmail.com" aria-label="Email">
+                <svg class="w-6 h-6" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+            </a>
+        </div>
+    </section>
+</main>
+
+<!-- ===== Footer ===== -->
+<footer class="w-full py-8 border-t border-white/5">
+    <div class="flex flex-col md:flex-row justify-between items-center max-w-container mx-auto px-6 gap-4">
+        <div class="text-xs tracking-widest uppercase text-on-surface-variant font-semibold">
+            © 2026 Zahra Almosawi.
+        </div>
+        <div class="flex gap-6 font-mono text-sm">
+            <a class="text-muted hover:text-primary transition-colors" href="https://github.com/zahralmosawi" target="_blank" rel="noopener">GitHub</a>
+            <a class="text-muted hover:text-primary transition-colors" href="https://www.linkedin.com/in/zahra-almosawi" target="_blank" rel="noopener">LinkedIn</a>
+            <a class="text-muted hover:text-primary transition-colors" href="mailto:zahralmosawii@gmail.com">Email</a>
+        </div>
+    </div>
+</footer>
+
+<script src="main.js"></script>
+
+</body>
+</html>
