@@ -161,8 +161,7 @@
         transition: grid-template-rows 0.45s cubic-bezier(0.4, 0, 0.2, 1);
     }
     .p-more > div { overflow: hidden; }
-    .p-card:hover .p-more,
-    .p-card:focus-within .p-more,
+    /* Universal trigger: works on touch (tap toggles .open) and everything else */
     .p-card.open .p-more {
         grid-template-rows: 1fr;
     }
@@ -171,11 +170,22 @@
         transform: translateY(6px);
         transition: opacity 0.4s ease 0.1s, transform 0.4s ease 0.1s;
     }
-    .p-card:hover .p-more p,
-    .p-card:focus-within .p-more p,
     .p-card.open .p-more p {
         opacity: 1;
         transform: translateY(0);
+    }
+    /* Hover/focus expansion only on devices that actually hover, so iOS
+       doesn't get stuck in a hover/focus state that blocks tap-to-close */
+    @media (hover: hover) {
+        .p-card:hover .p-more,
+        .p-card:focus-within .p-more {
+            grid-template-rows: 1fr;
+        }
+        .p-card:hover .p-more p,
+        .p-card:focus-within .p-more p {
+            opacity: 1;
+            transform: translateY(0);
+        }
     }
     /* Scroll reveal */
     .reveal {

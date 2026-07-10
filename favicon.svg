@@ -1,5 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <rect width="100" height="100" rx="24" fill="#020202"/>
-  <rect x="4" y="4" width="92" height="92" rx="21" fill="none" stroke="#dbbed7" stroke-opacity="0.3" stroke-width="2"/>
-  <text x="50" y="68" font-family="monospace" font-size="44" font-weight="700" letter-spacing="1" fill="#dbbed7" text-anchor="middle">ZA</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1500">
+  <rect width="1500" height="1500" rx="360" fill="#020202"/>
+  <rect x="30" y="30" width="1440" height="1440" rx="330" fill="none" stroke="#dbbed7" stroke-opacity="0.3" stroke-width="28"/>
+  <g transform="translate(753 762) scale(1.18) translate(-753 -762)">
+    <g fill="#dbbed7" transform="matrix(1,0,0,1,246,0)">
+      <g transform="translate(1.066176, 964.909847)"><path d="M 496.269531 -425.515625 L 45.839844 -425.515625 L 45.839844 -378.679688 L 383.660156 -378.679688 L 12.953125 0 L 468.367188 0 L 468.367188 -46.835938 L 123.570312 -46.835938 Z M 496.269531 -425.515625 "/></g>
+      <g transform="translate(460.462242, 964.909847)"><path d="M 541.113281 0 L 287 -457.402344 L -19.929688 54.808594 L 392.628906 -168.414062 L 485.308594 0 Z M 369.710938 -210.265625 L 107.625 -66.765625 L 284.007812 -364.726562 Z M 369.710938 -210.265625 "/></g>
+    </g>
+  </g>
 </svg>
